@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+body {
+  @apply bg-white text-black dark:bg-naruto-black dark:text-white overflow-x-hidden;
+  /* Hide default cursor for custom cursor */
+  cursor: none;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-naruto-green dark:bg-naruto-orange rounded-full;
+}
+
+/* Selection Color */
+::selection {
+  @apply bg-naruto-green text-white dark:bg-naruto-orange dark:text-black;
+}
