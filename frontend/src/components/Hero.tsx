@@ -9,6 +9,7 @@ export const Hero = () => {
     const [typingSpeed, setTypingSpeed] = useState(150);
 
     const roles = [
+        "Vibe Code",
         "Full Stack Developer",
         "AI-Augmented Full-Stack Developer",
         "UI/UX Designer",
